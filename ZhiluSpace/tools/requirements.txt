@@ -1,0 +1,2 @@
+# Optional: only needed by the Perfetto trace analyzers.
+perfetto==0.59.1

@@ -1,0 +1,39 @@
+# Local archives, recordings and machine-specific configuration
+.local/
+.idea/
+*.iml
+local.properties
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# Android / Gradle generated files
+.gradle/
+.kotlin/
+build/
+.cxx/
+.externalNativeBuild/
+captures/
+*.apk
+*.aab
+*.apks
+
+# Media is downloaded separately; benchmark evidence stays local
+/media/
+/benchmark-results/
+*.perfetto-trace
+*.trace
+*.hprof
+
+# Python and operating system files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.log

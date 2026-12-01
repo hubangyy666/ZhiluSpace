@@ -1,0 +1,32 @@
+[
+  {
+    "filename": "illustration_reading.png",
+    "author": "Pablo Stanley",
+    "collection": "Open Doodles",
+    "source": "https://opendoodles.s3-us-west-1.amazonaws.com/reading.png",
+    "homepage": "https://www.opendoodles.com/",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "974d22ab4ba05d9b2eaf03b2b3b495320444ad8d2db94319712d78bbc75e274a"
+  },
+  {
+    "filename": "illustration_plant.png",
+    "author": "Pablo Stanley",
+    "collection": "Open Doodles",
+    "source": "https://opendoodles.s3-us-west-1.amazonaws.com/plant.png",
+    "homepage": "https://www.opendoodles.com/",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "5b2c485e4a3f1ed949c3ac43efa59ba8309d3a43b8c0ce2b09ec0146106b7bdf"
+  },
+  {
+    "filename": "illustration_unboxing.png",
+    "author": "Pablo Stanley",
+    "collection": "Open Doodles",
+    "source": "https://opendoodles.s3-us-west-1.amazonaws.com/unboxing.png",
+    "homepage": "https://www.opendoodles.com/",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sha256": "997d6b5ac77b0712872b9255325dabfe5ef6261a0ce8e543e45233c2837547a5"
+  }
+]

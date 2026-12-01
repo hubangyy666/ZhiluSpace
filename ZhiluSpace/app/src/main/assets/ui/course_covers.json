@@ -1,0 +1,50 @@
+[
+  {
+    "video": "01_算法与计算基础.mp4",
+    "drawable": "course_mit_01.webp",
+    "timestamp_seconds": 20,
+    "bytes": 50876
+  },
+  {
+    "video": "02_数据结构与动态数组.mp4",
+    "drawable": "course_mit_02.webp",
+    "timestamp_seconds": 20,
+    "bytes": 48838
+  },
+  {
+    "video": "03_集合与排序.mp4",
+    "drawable": "course_mit_03.webp",
+    "timestamp_seconds": 20,
+    "bytes": 16276
+  },
+  {
+    "video": "04_哈希表.mp4",
+    "drawable": "course_mit_04.webp",
+    "timestamp_seconds": 20,
+    "bytes": 20290
+  },
+  {
+    "video": "05_线性排序.mp4",
+    "drawable": "course_mit_05.webp",
+    "timestamp_seconds": 20,
+    "bytes": 18056
+  },
+  {
+    "video": "06_二叉树基础.mp4",
+    "drawable": "course_mit_06.webp",
+    "timestamp_seconds": 20,
+    "bytes": 41024
+  },
+  {
+    "video": "07_AVL平衡二叉树.mp4",
+    "drawable": "course_mit_07.webp",
+    "timestamp_seconds": 20,
+    "bytes": 28632
+  },
+  {
+    "video": "08_二叉堆.mp4",
+    "drawable": "course_mit_08.webp",
+    "timestamp_seconds": 20,
+    "bytes": 53082
+  }
+]

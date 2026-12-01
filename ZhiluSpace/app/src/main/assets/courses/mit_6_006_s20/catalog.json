@@ -1,0 +1,58 @@
+[
+  {
+    "id": "mit_6_006_01",
+    "file": "01_算法与计算基础.mp4",
+    "title": "MIT 算法 · 第1讲：算法与计算基础",
+    "durationMs": 2738370,
+    "subtitleAsset": "courses/mit_6_006_s20/lecture_01.srt"
+  },
+  {
+    "id": "mit_6_006_02",
+    "file": "02_数据结构与动态数组.mp4",
+    "title": "MIT 算法 · 第2讲：数据结构与动态数组",
+    "durationMs": 3017510,
+    "subtitleAsset": "courses/mit_6_006_s20/lecture_02.srt"
+  },
+  {
+    "id": "mit_6_006_03",
+    "file": "03_集合与排序.mp4",
+    "title": "MIT 算法 · 第3讲：集合与排序",
+    "durationMs": 3175620,
+    "subtitleAsset": "courses/mit_6_006_s20/lecture_03.srt"
+  },
+  {
+    "id": "mit_6_006_04",
+    "file": "04_哈希表.mp4",
+    "title": "MIT 算法 · 第4讲：哈希表",
+    "durationMs": 3174320,
+    "subtitleAsset": "courses/mit_6_006_s20/lecture_04.srt"
+  },
+  {
+    "id": "mit_6_006_05",
+    "file": "05_线性排序.mp4",
+    "title": "MIT 算法 · 第5讲：线性排序",
+    "durationMs": 3116950,
+    "subtitleAsset": "courses/mit_6_006_s20/lecture_05.srt"
+  },
+  {
+    "id": "mit_6_006_06",
+    "file": "06_二叉树基础.mp4",
+    "title": "MIT 算法 · 第6讲：二叉树基础",
+    "durationMs": 3058010,
+    "subtitleAsset": "courses/mit_6_006_s20/lecture_06.srt"
+  },
+  {
+    "id": "mit_6_006_07",
+    "file": "07_AVL平衡二叉树.mp4",
+    "title": "MIT 算法 · 第7讲：AVL平衡二叉树",
+    "durationMs": 3248320,
+    "subtitleAsset": "courses/mit_6_006_s20/lecture_07.srt"
+  },
+  {
+    "id": "mit_6_006_08",
+    "file": "08_二叉堆.mp4",
+    "title": "MIT 算法 · 第8讲：二叉堆",
+    "durationMs": 3051090,
+    "subtitleAsset": "courses/mit_6_006_s20/lecture_08.srt"
+  }
+]

@@ -1,0 +1,95 @@
+{
+  "course": "MIT 6.006 Introduction to Algorithms, Spring 2020",
+  "publisher": "MIT OpenCourseWare",
+  "instructors": [
+    "Erik Demaine",
+    "Jason Ku",
+    "Justin Solomon"
+  ],
+  "course_url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "files": [
+    {
+      "filename": "01_算法与计算基础.mp4",
+      "download_url": "https://archive.org/download/MIT6.006S20/MIT6_006S20_02_04_Lecture_1_300k.mp4",
+      "source_sha1": "eafd5a1a5be82ac9c2372f943a1b47904d9b380c"
+    },
+    {
+      "filename": "01_算法与计算基础.srt",
+      "download_url": "https://archive.org/download/MIT6.006S20/MIT6_006S20_02_04_Lecture_1_300k.srt",
+      "source_sha1": "e4ea743fab260b731bfe44c71b42063d605451e8"
+    },
+    {
+      "filename": "02_数据结构与动态数组.mp4",
+      "download_url": "https://archive.org/download/MIT6.006S20/MIT6_006S20_02_06_Lecture_2_300k.mp4",
+      "source_sha1": "04a645a0590849e1f69e88b02e3fd95e555cb6d9"
+    },
+    {
+      "filename": "02_数据结构与动态数组.srt",
+      "download_url": "https://archive.org/download/MIT6.006S20/MIT6_006S20_02_06_Lecture_2_300k.srt",
+      "source_sha1": "5048602a35d635b7f7d9260107f242231a0835aa"
+    },
+    {
+      "filename": "03_集合与排序.mp4",
+      "download_url": "https://archive.org/download/MIT6.006S20/MIT6_006S20_02_11_Lecture_3_300k.mp4",
+      "source_sha1": "f9ac68abe79dc1833bad7af88cb3ce359db58d8c"
+    },
+    {
+      "filename": "03_集合与排序.srt",
+      "download_url": "https://archive.org/download/MIT6.006S20/MIT6_006S20_02_11_Lecture_3_300k.srt",
+      "source_sha1": "532dec451c904478baaed27404d9635b26c120b5"
+    },
+    {
+      "filename": "04_哈希表.mp4",
+      "download_url": "https://archive.org/download/MIT6.006S20/MIT6_006S20_02_13_Lecture_4_300k.mp4",
+      "source_sha1": "95bf3f4c30f9b49eac5db1c7785fad45e50099c4"
+    },
+    {
+      "filename": "04_哈希表.srt",
+      "download_url": "https://archive.org/download/MIT6.006S20/MIT6_006S20_02_13_Lecture_4_300k.srt",
+      "source_sha1": "bbc3a1842bee9e02f318b776cef428e1591839f3"
+    },
+    {
+      "filename": "05_线性排序.mp4",
+      "download_url": "https://archive.org/download/MIT6.006S20/MIT6_006S20_02_20_Lecture_5_300k.mp4",
+      "source_sha1": "3d57a222a06df15b9afe25ed0b52b9e00a81da5b"
+    },
+    {
+      "filename": "05_线性排序.srt",
+      "download_url": "https://archive.org/download/MIT6.006S20/MIT6_006S20_02_20_Lecture_5_300k.srt",
+      "source_sha1": "11aa38f6378d6790280ff833c8d3a8e6479b9e2f"
+    },
+    {
+      "filename": "06_二叉树基础.mp4",
+      "download_url": "https://archive.org/download/MIT6.006S20/MIT6_006S20_02_25_Lecture_6_300k.mp4",
+      "source_sha1": "1bbbc2e111a63023ab09c4f1e291a291f5d87073"
+    },
+    {
+      "filename": "06_二叉树基础.srt",
+      "download_url": "https://archive.org/download/MIT6.006S20/MIT6_006S20_02_25_Lecture_6_300k.srt",
+      "source_sha1": "278e7eb8afc75d0fa7bbcb2a512653ec3d3aa8f1"
+    },
+    {
+      "filename": "07_AVL平衡二叉树.mp4",
+      "download_url": "https://archive.org/download/MIT6.006S20/MIT6_006S20_02_27_Lecture_7_300k.mp4",
+      "source_sha1": "4a8bc71c11a8e6a863de8ba75c369742f0996c45"
+    },
+    {
+      "filename": "07_AVL平衡二叉树.srt",
+      "download_url": "https://archive.org/download/MIT6.006S20/MIT6_006S20_02_27_Lecture_7_300k.srt",
+      "source_sha1": "9aef09d49e6eaeead543611506749ba99fb524d9"
+    },
+    {
+      "filename": "08_二叉堆.mp4",
+      "download_url": "https://archive.org/download/MIT6.006S20/MIT6_006S20_03_03_Lecture_8_300k.mp4",
+      "source_sha1": "551eed00f705d2983cf14a16fc4c2b1f12783db3"
+    },
+    {
+      "filename": "08_二叉堆.srt",
+      "download_url": "https://archive.org/download/MIT6.006S20/MIT6_006S20_03_03_Lecture_8_300k.srt",
+      "source_sha1": "7aca5104a22f7fbe26b6db56a29467da07616311"
+    }
+  ],
+  "changes": "Original MP4 and English SRT content retained. Local filenames and catalog titles translated to Chinese."
+}
